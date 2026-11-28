@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/peekray/peekray/main/README de Ciberseguridad en Rojo y Negro.png" width="100%"/>
+  <img src="https://raw.githubusercontent.com/peekray/peekray/main/peekray-banner.png" width="100%"/>
 </p>
 
 <h1 align="center">🔴 RAYMOND RAMIREZ 🔴</h1>
