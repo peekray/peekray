@@ -1,5 +1,3 @@
-
-<!-- README de Ciberseguridad en Rojo y Negro.png -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/peekray/peekray/main/banner.png" width="100%"/>
 </p>
