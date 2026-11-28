@@ -1,159 +1,133 @@
 
-<!-- BANNER PRINCIPAL -->
+<!-- BANNER: sube tu imagen al repositorio como banner.png -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003b2f,100:00ff88&height=200&section=header&text=RAYMOND%20RAMIREZ&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%20ETHICAL%20HACKING&descAlignY=60&descSize=17"/>
+  <img src="https://raw.githubusercontent.com/peekray/peekray/main/banner.png" width="100%"/>
 </p>
 
-<h1 align="center">👨‍💻 ¡Hola! Soy Raymond</h1>
+<h1 align="center">🔴 RAYMOND RAMIREZ 🔴</h1>
+
+<h3 align="center">
+  CIBERSEGURIDAD | ETHICAL HACKING | PENTESTING
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Estudiante+de+Ciberseguridad;Pentester+Junior+en+formaci%C3%B3n;Ethical+Hacking+%7C+Offensive+Security;Aprendiendo+algo+nuevo+cada+d%C3%ADa"/>
-</p>
-
-<p align="center">
-  <img src="https://github.com/peekray.png" width="130" style="border-radius:50%">
-</p>
-
-<p align="center">
-  🔐 Ciberseguridad | 🐉 Kali Linux | 💻 Ethical Hacking
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=FF2020&center=true&vCenter=true&width=600&lines=Bienvenido+a+mi+perfil;Estudiante+de+Ciberseguridad;Aspiring+Junior+Penetration+Tester;Learning+Offensive+Security"/>
 </p>
 
 ---
 
-## 🧑‍💻 Sobre mí
+## 👤 SOBRE MÍ
 
-Soy estudiante de un grado asociado en Ciberseguridad, apasionado por la tecnología, la seguridad informática y el hacking ético.
+¡Hola! Soy Raymond, estudiante de Ciberseguridad y apasionado por el hacking ético y la seguridad informática.
 
-Actualmente estoy desarrollando mis habilidades en **Pentesting y Offensive Security**, mediante laboratorios prácticos, proyectos personales y plataformas de entrenamiento como Hack The Box.
+Actualmente estoy desarrollando mis habilidades en Pentesting, Offensive Security y seguridad de sistemas mediante laboratorios prácticos y proyectos personales.
 
-🎯 Mi objetivo es convertirme en **Junior Penetration Tester**.
+🎯 Mi objetivo: convertirme en **Junior Penetration Tester**.
 
-- 🎓 Estudiante de Ciberseguridad.
-- 🔍 Aprendiendo identificación y explotación de vulnerabilidades.
-- 🐉 Utilizando Kali Linux en laboratorios controlados.
+- 🎓 Grado Asociado en Ciberseguridad.
+- 🔴 Interés principal: Offensive Security.
+- 🐉 Sistema principal de laboratorio: Kali Linux.
 - 🧪 Practicando en Hack The Box.
-- 🛠️ Desarrollando proyectos de seguridad informática.
-- 📚 Siempre aprendiendo y mejorando.
+- 💻 Construyendo proyectos prácticos.
+- 📚 Aprendizaje continuo.
 
 ---
 
-## 🛠️ Herramientas y tecnologías
+## ⚔️ HERRAMIENTAS
 
-### 🔴 Pentesting & Ethical Hacking
+### 🔴 Pentesting
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge&logo=linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Gobuster-222222?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/John_the_Ripper-333333?style=for-the-badge"/>
+<p>
+<img src="https://img.shields.io/badge/Nmap-CC0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Metasploit-CC0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Burp_Suite-CC0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gobuster-CC0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/John_the_Ripper-CC0000?style=for-the-badge"/>
 </p>
 
-### 💻 Sistemas operativos y programación
+### 💻 Sistemas y desarrollo
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,linux,windows,python,bash,git,github"/>
+<p>
+<img src="https://skillicons.dev/icons?i=kali,linux,windows,python,bash,docker,git,github"/>
 </p>
 
-### 🔐 Áreas de conocimiento
+### 🛡️ Áreas de aprendizaje
 
 - Network Scanning & Enumeration
 - Vulnerability Assessment
 - Web Application Security
 - Active Directory Security
+- OSINT
 - Network Traffic Analysis
-- OSINT Fundamentals
-- Linux Command Line
+- DevSecOps Fundamentals
+- Container Security
 
 ---
 
-## 🚀 Mis proyectos
+## 🚀 PROYECTOS
 
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🛡️ Mini SOC Home Lab</h3>
-<p align="center">
-<img src="https://img.shields.io/badge/Splunk-SIEM-00A3E0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Sysmon-Monitoring-blue?style=for-the-badge"/>
-</p>
-<p align="center">
-Laboratorio de monitoreo de seguridad utilizando Windows, Sysmon y Splunk para analizar eventos y detectar actividad sospechosa.
-</p>
-<p align="center">
-<a href="https://github.com/peekray/mini-soc-home-lab">Ver proyecto</a>
-</p>
-</td>
+| Proyecto | Descripción |
+|---|---|
+| 🛡️ Mini SOC Home Lab | Monitoreo, Sysmon y Splunk |
+| 🏢 Active Directory Security Lab | Seguridad de entornos Windows |
+| 🔍 DevSecOps Semgrep Lab | Análisis estático de código |
+| 🐳 Docker Trivy Scan | Análisis de vulnerabilidades en contenedores |
+| 🌐 Docker Nginx Lab | Laboratorio de Nginx y Docker |
+| ⚙️ DevSecOps Lab | Prácticas de DevSecOps |
+| 🔄 DevSecOps GitHub Actions | Automatización CI/CD |
+| 🐍 Python Labs | Programación y scripting |
 
-<td width="50%">
-<h3 align="center">🏢 Active Directory Security Lab</h3>
-<p align="center">
-<img src="https://img.shields.io/badge/Active_Directory-Windows-blue?style=for-the-badge"/>
-</p>
-<p align="center">
-Laboratorio práctico enfocado en entornos Active Directory y fundamentos de seguridad en dominios Windows.
-</p>
-<p align="center">
-<a href="https://github.com/peekray/Active-Directory-Security-Lab">Ver proyecto</a>
-</p>
-</td>
-</tr>
-</table>
+### 🦠 Próximo proyecto
 
-### 🦠 Ransomware Simulation & Incident Response
+**Ransomware Simulation & Incident Response**
 
-<em>En desarrollo</em>
-
-Laboratorio controlado para estudiar el comportamiento de ransomware, técnicas de detección y procedimientos de respuesta ante incidentes.
+Laboratorio controlado para estudiar comportamiento de ransomware, detección y respuesta ante incidentes.
 
 ---
 
-## 🎯 Actualmente estoy aprendiendo
+## 🎯 OBJETIVOS ACTUALES
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-- 🔎 Enumeración de servicios y puertos.
-- 🌐 Pentesting de aplicaciones web.
-- 🔓 Identificación y explotación de vulnerabilidades.
-- 🏢 Seguridad en Active Directory.
-- 🐍 Automatización con Python.
-- 🧪 Resolución de máquinas en Hack The Box.
+- [ ] Mejorar mis habilidades de Pentesting.
+- [ ] Completar máquinas de Hack The Box.
+- [ ] Aprender explotación de vulnerabilidades.
+- [ ] Mejorar Python y Bash.
+- [ ] Profundizar en Active Directory.
+- [ ] Crear herramientas propias de seguridad.
+- [ ] Construir un portafolio profesional.
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 📊 GITHUB STATS
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=peekray&theme=tokyonight" width="90%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=peekray&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api?username=peekray&show_icons=true&theme=transparent&title_color=FF2020&icon_color=FF2020&text_color=FFFFFF&border_color=8B0000&bg_color=000000" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=peekray&layout=compact&theme=transparent&title_color=FF2020&text_color=FFFFFF&border_color=8B0000&bg_color=000000" width="48%"/>
 </p>
 
 ---
 
-## 🌐 Conecta conmigo
+## 🌐 CONECTA CONMIGO
 
 <p align="center">
-  <a href="https://github.com/peekray">
-    <img src="www.linkedin.com/in/raymond-ramirez-795a11417"/>
-  </a>
-  <a href="https://www.linkedin.com/in/raymondramirez-795a11417/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+<a href="https://github.com/peekray">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/raymondramirez-795a11417/">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=red"/>
+</a>
 </p>
 
 ---
 
+<h3 align="center">
+🔴 THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL. 🔴
+</h3>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:050505&height=100&section=footer"/>
+  <i>Siempre aprendiendo. Siempre mejorando.</i>
 </p>
 
-<h3 align="center">🔐 "El conocimiento se construye practicando."</h3>
-<p align="center">Siempre aprendiendo. Siempre mejorando.</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:8B0000&height=100&section=footer"/>
+</p>
