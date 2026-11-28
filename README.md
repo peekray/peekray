@@ -142,7 +142,7 @@ Laboratorio controlado para estudiar el comportamiento de ransomware, técnicas 
 
 <p align="center">
   <a href="https://github.com/peekray">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="www.linkedin.com/in/raymond-ramirez-795a11417"/>
   </a>
   <a href="https://www.linkedin.com/in/raymondramirez-795a11417/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
